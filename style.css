@@ -4,8 +4,6 @@ body {
   align-content: center;
   min-width: auto;
   overscroll-behavior-x: none;
-  background-image: url("https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExbTdrNDdwbmw3ZHliNnFmNmt6dHEwM2Jja2FjMjBjZXo4aTBldnplYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/FlodpfQUBSp20/giphy.gif");
-  background-attachment: fixed;
 }
 
 .header {
@@ -33,6 +31,16 @@ body {
 }
 
 /*parent/main containers*/
+.card-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  width: 95%;
+}
+
+/*child containers*/
 .info-card {
   display: flex;
   flex-direction: column;
@@ -40,6 +48,7 @@ body {
   align-items: center;
   align-content: center;
   width: 95%;
+  background-color: hsl(0, 100%, 79%);
 }
 
 .info-card div {
@@ -53,25 +62,25 @@ body {
   border-radius: 25px;
   align-content: center;
   text-align: center;
+  background-color: hsl(0, 100%, 79%);
 }
 
-.card-container {
+.img-card {
   display: flex;
-  flex-direction: row;
-  justify-content: space-around;
+  flex-direction: column;
+  justify-content: center;
   align-items: center;
   align-content: center;
   width: 95%;
 }
 
-.card-container div {
-  flex-direction: row;
+.img-card div {
+  flex-direction: column;
   align-items: center;
-  justify-content: space-evenly;
-  width: 100%;
   margin: 10px;
-  padding: 20px;
+  padding: 10px;
   font-size: 30px;
+  border-radius: 25px;
   align-content: center;
   text-align: center;
 }
