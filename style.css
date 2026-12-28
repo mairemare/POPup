@@ -4,6 +4,7 @@ body {
   align-content: center;
   min-width: auto;
   overscroll-behavior-x: none;
+  margin: 0px;
 }
 
 .header {
@@ -12,8 +13,8 @@ body {
   justify-content: center;
   align-items: center;
   align-content: center;
-  width: 95%;
-  color: #0a0a0a;
+  width: 100%;
+  background-color: hsl(320, 100%, 79%);
 }
 
 .header div {
@@ -27,7 +28,25 @@ body {
   border-radius: 25px;
   align-content: center;
   text-align: center;
-  color: #0a0a0a;
+}
+
+.nav-bar {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  width: 100%;
+  background-color: hwb(269 58% 0%);
+}
+
+.nav-bar div {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  align-content: left;
+  width: 100%;
 }
 
 /*parent/main containers*/
@@ -35,34 +54,40 @@ body {
   display: flex;
   flex-direction: row;
   justify-content: center;
-  align-items: center;
-  align-content: center;
-  width: 95%;
+  border: 10px;
+}
+
+.card-container div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 100%;
+  width: 100%;
+  border: 0px;
+  background-color: hsl(136, 100%, 73%);
+  height: auto;
 }
 
 /*child containers*/
 .info-card {
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  align-content: center;
-  width: 95%;
-  background-color: hsl(0, 100%, 79%);
+  justify-content: left;
+  align-items: left;
+  align-content: left;
 }
 
 .info-card div {
   flex-direction: column;
-  align-items: center;
+  text-align: left;
   justify-content: space-evenly;
-  width: 100%;
-  margin: 10px;
-  padding: 10px;
-  font-size: 30px;
-  border-radius: 25px;
-  align-content: center;
-  text-align: center;
-  background-color: hsl(0, 100%, 79%);
+  justify-content: left;
+  align-items: flex-start;
+  margin: 15px;
+  width: 50%;
+  max-width: 50%;
+  height: auto;
+  max-height: 100%;
 }
 
 .img-card {
@@ -71,16 +96,56 @@ body {
   justify-content: center;
   align-items: center;
   align-content: center;
-  width: 95%;
+  width: 50%;
+  max-width: 50%;
+  height: 100%;
+  max-height: 100%;
 }
 
 .img-card div {
+  display: flex;
   flex-direction: column;
+  justify-content: center;
   align-items: center;
-  margin: 10px;
-  padding: 10px;
-  font-size: 30px;
-  border-radius: 25px;
   align-content: center;
+}
+
+/*text*/
+h1 {
+  font-size: 80px;
   text-align: center;
+  margin: 20px;
+}
+h2 {
+  font-size: 50px;
+  text-align: left;
+  margin: 15px;
+  vertical-align: top;
+}
+h3 {
+  font-size: 30px;
+  text-align: left;
+  margin: 10px;
+}
+h4 {
+  font-size: 20px;
+  text-align: center;
+  margin: 10px;
+}
+p {
+  font-size: 15px;
+  text-align: left;
+  margin: 10px;
+  width: 90%;
+  max-width: 100%;
+}
+ul {
+  margin: 10px;
+}
+li {
+  font-size: 15px;
+  text-align: left;
+  margin: 5px;
+  width: 90%;
+  max-width: 100%;
 }
