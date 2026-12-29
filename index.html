@@ -7,17 +7,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   </head>
   <body>
-    <div class="nav-bar">
-      <ul>
-        <li><a href="#home" class="active">Home</a></li>
-        <li><a href="#news">News</a></li>
-        <li><a href="#pop-stars">Pop Stars</a></li>
-      </ul>
-    </div>
+    <ul-nav>
+      <li-nav><a href="#home" class="active">Home</a></li-nav>
+      <li-nav><a href="#news">News</a></li-nav>
+      <li-nav class="dropdown">
+        <a href="javascript:void(0)" class="dropbtn">Pop Stars</a>
+        <div class="dropdown-content">
+          <a href="#">Link 1</a>
+          <a href="#">Link 2</a>
+          <a href="#">Link 3</a>
+        </div>
+      </li-nav>
+    </ul-nav>
+
     <div class="header">
       <h1>POPup!</h1>
       <h4>Welcome to the Pop Almanac!</h4>
     </div>
+
     <!-- #content starts here -->
     <!-- #every card container is a row flexbox with the bio on the left and image on the right -->
 

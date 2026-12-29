@@ -30,23 +30,66 @@ body {
   text-align: center;
 }
 
-.nav-bar {
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
-  align-items: center;
-  align-content: center;
+/*nav-bar*/
+ul-nav {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  display: block;
+  justify-content: left;
   width: 100%;
   background-color: hwb(269 58% 0%);
+  position: sticky;
+  top: 0;
 }
 
-.nav-bar div {
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
-  align-items: center;
-  align-content: left;
-  width: 100%;
+li-nav {
+  float: left;
+}
+
+li-nav a,
+.dropbtn {
+  display: inline-block;
+  color: rgb(0, 0, 0);
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+li-nav a:hover,
+.dropdown:hover .dropbtn {
+  background-color: rgb(255, 230, 0);
+}
+
+li-navli.dropdown {
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  z-index: 2;
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+.dropdown-content a:hover {
+  background-color: #f1f1f1;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+  position: relative;
 }
 
 /*parent/main containers*/
@@ -59,12 +102,10 @@ body {
 
 .card-container div {
   display: flex;
-  flex-direction: column;
-  justify-content: center;
   max-width: 100%;
   width: 100%;
   border: 0px;
-  background-color: hsl(136, 100%, 73%);
+  background-color: hwb(352 46% 0%);
   height: auto;
 }
 
