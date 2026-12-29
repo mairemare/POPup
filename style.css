@@ -31,65 +31,37 @@ body {
 }
 
 /*nav-bar*/
+
 ul-nav {
   list-style-type: none;
   margin: 0;
   padding: 0;
   overflow: hidden;
   display: block;
-  justify-content: left;
-  width: 100%;
-  background-color: hwb(269 58% 0%);
+  background-color: #dca0ff;
   position: sticky;
   top: 0;
 }
 
-li-nav {
+ul-nav li-nav {
   float: left;
+  border-right: 1px solid #ffffff;
 }
 
-li-nav a,
-.dropbtn {
-  display: inline-block;
+ul-nav li-nav a {
+  display: block;
   color: rgb(0, 0, 0);
   text-align: center;
   padding: 14px 16px;
   text-decoration: none;
 }
 
-li-nav a:hover,
-.dropdown:hover .dropbtn {
-  background-color: rgb(255, 230, 0);
+ul-nav li-nav a:hover {
+  background-color: #ffe281;
 }
 
-li-navli.dropdown {
-  display: inline-block;
-}
-
-.dropdown-content {
-  display: none;
-  position: absolute;
-  background-color: #f9f9f9;
-  min-width: 160px;
-  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
-  z-index: 2;
-}
-
-.dropdown-content a {
-  color: black;
-  padding: 12px 16px;
-  text-decoration: none;
-  display: block;
-  text-align: left;
-}
-
-.dropdown-content a:hover {
-  background-color: #f1f1f1;
-}
-
-.dropdown:hover .dropdown-content {
-  display: block;
-  position: relative;
+ul-nav li-nav a.active {
+  background-color: #ffe79a;
 }
 
 /*parent/main containers*/
@@ -106,6 +78,22 @@ li-navli.dropdown {
   width: 100%;
   border: 0px;
   background-color: hwb(352 46% 0%);
+  height: auto;
+}
+
+.pop-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  border: 10px;
+}
+
+.pop-container div {
+  display: flex;
+  max-width: 100%;
+  width: 100%;
+  border: 0px;
+  background-color: hwb(202 66% 0%);
   height: auto;
 }
 
@@ -167,11 +155,18 @@ h3 {
   font-size: 30px;
   text-align: left;
   margin: 10px;
+  margin-left: 15px;
 }
 h4 {
   font-size: 20px;
   text-align: center;
   margin: 10px;
+}
+h5 {
+  font-size: 20px;
+  text-align: center;
+  margin: 10px;
+  float: right;
 }
 p {
   font-size: 15px;
@@ -179,8 +174,9 @@ p {
   margin: 10px;
   width: 90%;
   max-width: 100%;
+  margin-left: 15px;
 }
-ul {
+.ul-facts {
   margin: 10px;
 }
 li {
