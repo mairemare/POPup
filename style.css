@@ -39,7 +39,8 @@ body {
   align-content: center;
   width: 100%;
   background-color: hsl(56, 100%, 73%);
-  border: 1px solid black;
+  border-top: 1px solid black;
+  border-bottom: 1px solid black;
 }
 
 .divider div {
@@ -61,6 +62,7 @@ ul-nav {
   background-color: #dca0ff;
   position: sticky;
   top: 0;
+  z-index: 5;
 }
 
 ul-nav li-nav {
@@ -122,9 +124,12 @@ ul-nav li-nav a.active {
 .info-card {
   display: flex;
   flex-direction: column;
-  justify-content: left;
-  align-items: left;
+  justify-content: center;
+  align-items: center;
   align-content: left;
+  border-width: 7px;
+  border-style: solid;
+  border-image: url("https://i.imgur.com/8xftJ3v.gif") 7 fill round;
 }
 
 .info-card div {
@@ -367,4 +372,31 @@ li {
   padding: 0.3em;
   vertical-align: middle;
   background-color: #fff2ca;
+}
+
+.disk {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  -webkit-mask-image: url(https://i.postimg.cc/3RYpcLqS/14.png);
+  -webkit-mask-size: 100%;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+  overflow: hidden;
+  overflow-clip-margin: unset;
+}
+
+.disk {
+  animation-name: spin;
+  animation-timing-function: linear;
+}
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
 }
