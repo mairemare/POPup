@@ -208,8 +208,9 @@ p {
   max-width: 100%;
   margin-left: 15px;
 }
-.ul-facts {
-  margin: 10px;
+ul {
+  margin-top: 5px;
+  margin-bottom: 5px;
 }
 li {
   font-size: 15px;

@@ -12,7 +12,7 @@
     <li-nav><a href="#home" class="active">Home</a></li-nav>
     <li-nav><a href="#artists">Artists</a></li-nav>
     <li-nav><a href="#news">News</a></li-nav>
-    <li-nav><a href="#culture">Culture</a></li-nav>
+    <li-nav><a href="#games">Games</a></li-nav>
   </ul-nav>
   <body>
     <!-- #home starts here -->
@@ -27,6 +27,7 @@
         <h4>daily dose of pop culture</h4>
       </div>
       <div class="pop-container">
+        <!-- #date -->
         <div class="info-card">
           <h5>Today's Date:</h5>
           <h4><span id="current-date"></span></h4>
@@ -36,9 +37,16 @@
               today.toLocaleDateString();
           </script>
           <h6>---</h6>
-          <h6>Question of the Day</h6>
-          <p>What is your favorite pop culture moment?</p>
+          <h6>Upcoming Events</h6>
+          <ul>
+            <li><b>Critic's Choice Awards</b> - January 3, 2027</li>
+            <li><b>The Grammys</b> - February 7, 2027</li>
+
+            <li><b>Golden Globe Awards</b> — January 10, 2027</li>
+            <li><b>Academy Awards (Oscars)</b> — March 14, 2027</li>
+          </ul>
         </div>
+        <!-- #overview -->
         <div class="info-card">
           <h3>Overview</h3>
           <p>
@@ -50,6 +58,7 @@
             mini-games (coming soon).
           </p>
         </div>
+        <!-- #fun fact -->
         <div class="info-card">
           <h3>Fun Fact of the Day:</h3>
           <p>
@@ -63,10 +72,7 @@
             width="50%"
           />
         </div>
-        <div class="info-card">
-          <h3>Upcoming Events:</h3>
-          <p>The grammys are on</p>
-        </div>
+        <!-- #song of the day -->
         <div class="info-card">
           <h5>Song of the Day:</h5>
           <img class="disk" src="images/do-that-again.jpg" alt="disk" />
@@ -76,6 +82,18 @@
             talks about longing that person and while letting that relationship
             go.
           </p>
+        </div>
+        <div class="info-card">
+          <h5>Question of the Week:</h5>
+          <p>What is your favorite pop culture moment?</p>
+          <form>
+            <input type="text" id="answer" value="" /><br /><br />
+            <input type="submit" value="Submit" />
+          </form>
+        </div>
+        <div class="info-card">
+          <h5>Must Watch Movie:</h5>
+          <h5>16 Wishes</h5>
         </div>
       </div>
     </section>
@@ -142,6 +160,7 @@
       <div class="divider">
         <h4>* POPArtists *</h4>
       </div>
+      <div class="pop-container"></div>
     </section>
 
     <section id="news">
