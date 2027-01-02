@@ -1,5 +1,7 @@
 # POPup
 
+https://mairemare.github.io/POPup/
+
 ### What is POPup!
 
 Welcome to POPup! The online pop almanac where you could find all sorts of facts, news, events in pop culture. This is a concept website is based on almanacs (mostly Nat Geo almanacs) but it only talks about pop culture.
