@@ -7,6 +7,7 @@ body {
   margin: 0px;
   background-color: hsl(320, 100%, 87%);
   width: auto;
+  font-family: "Times New Roman", Times, serif;
 }
 
 .header {
@@ -21,6 +22,29 @@ body {
 
 .header div {
   flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  width: 100%;
+  margin: 10px;
+  padding: 10px;
+  font-size: 30px;
+  border-radius: 25px;
+  align-content: center;
+  text-align: center;
+}
+
+.footer {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  width: 100%;
+  background-color: hsl(320, 100%, 79%);
+}
+
+.footer div {
+  flex-direction: row;
   align-items: center;
   justify-content: space-evenly;
   width: 100%;
@@ -351,7 +375,7 @@ li {
   border-right: 1px solid #868a8e;
   box-shadow: none;
 }
-
+/*horizontal scroll*/
 #hoohoo {
   border: 1px solid black;
   white-space: nowrap;
@@ -364,18 +388,19 @@ li {
 
 .lala {
   width: 15em;
-  overflow-y: hidden;
+  overflow-y: scroll;
   overflow-x: hidden;
   border: 1px solid black;
   border-radius: 5px;
   white-space: normal;
   display: inline-block;
-  height: 90%;
+  height: 20em;
   padding: 0.3em;
   vertical-align: middle;
   background-color: #fff2ca;
 }
 
+/*disk*/
 .disk {
   width: 150px;
   height: 150px;
